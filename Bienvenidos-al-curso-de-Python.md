@@ -1,4 +1,3 @@
-<h1 align="center">Bienvenidos al curso de Python</h1>
 
 ## 1. Introducción a la programación
 ## 2. Introducción a Python 3
