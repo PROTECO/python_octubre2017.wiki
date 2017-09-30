@@ -1,1 +1,1 @@
-Welcome to the python_octubre2018 wiki!
+En este curso aprenderás los conceptos básicos para aprender a programar con Python, además al final del curso sabrás utilizar de forma general cada uno de los paradigmas con los que cuenta este poderoso lenguaje y sobre todo te divertirás.
