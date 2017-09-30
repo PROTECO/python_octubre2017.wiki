@@ -1,0 +1,1 @@
+<p align="center">© PROTECO 2017</p>
