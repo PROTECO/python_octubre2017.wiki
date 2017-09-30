@@ -12,3 +12,9 @@ En este curso aprenderás los conceptos básicos para aprender a programar con P
 
 ## 7. *Aplicación 
 Modulo a elegir por los asistentes 
+
+## Recursos
+* [Descargar Python](https://www.python.org/downloads/)
+* [Documentación Oficial](https://www.python.org/doc/)
+* [Editor de Texto: Sublime Text 3](https://www.sublimetext.com/3)
+* [Guía de estilo PEP 8](https://www.python.org/dev/peps/pep-0008/)
