@@ -2,6 +2,8 @@
 En este curso aprenderás los conceptos básicos para aprender a programar con Python, además al final del curso sabrás utilizar de forma general cada uno de los paradigmas con los que cuenta este poderoso lenguaje y sobre todo te divertirás.
 
 ## 1. Introducción a la programación
+La programación es el proceso de crear un conjunto de instrucciones que le indiquen a una computadora cómo debe realizar una tarea. La programación se puede aplicar con una variedad de "lenguajes" de programación como veremos en este curso de Python.
+
 ## 2. Introducción a Python 3
 
 ## 3. Tipos de datos
